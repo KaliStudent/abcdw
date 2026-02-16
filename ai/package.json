@@ -1,4 +1,4 @@
-json{
+{
   "name": "linksnip",
   "version": "1.0.0",
   "description": "URL shortener service",
@@ -27,18 +27,3 @@ json{
     "nodemon": "^2.0.12"
   }
 }
-Docker Support
-Create a Dockerfile:
-dockerfileFROM node:16-alpine
-
-WORKDIR /app
-
-COPY package*.json ./
-
-RUN npm install --production
-
-COPY . .
-
-EXPOSE 5000
-
-CMD ["npm", "start"]
